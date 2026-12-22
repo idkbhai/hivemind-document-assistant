@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+python-dotenv
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+numpy
+langgraph

@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; }
+body { background: #e9eef0; color: #17303f; font: 16px/1.6 "Segoe UI", sans-serif; }
+main { max-width: 760px; height: 100vh; margin: auto; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { font: 600 1.8rem Georgia, serif; }
+.upload, button { background: #17303f; color: #fff; border: 0; border-radius: 6px; padding: 10px 18px; font: inherit; cursor: pointer; }
+.upload input { position: absolute; opacity: 0; width: 1px; }
+.upload:focus-within, button:focus-visible { outline: 3px solid #f2c94c; }
+button:disabled { opacity: 0.5; }
+.files, .note { color: #526874; }
+section { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
+.you { align-self: flex-end; background: #cfe0e6; padding: 8px 14px; border-radius: 14px 14px 2px 14px; max-width: 80%; }
+.bot { background: #fff; padding: 16px 20px; border-left: 4px solid #f2c94c; white-space: pre-wrap; font-family: Georgia, serif; }
+.pages { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.pages span { background: #fbe9a6; padding: 0 8px; font: 0.85rem "Segoe UI", sans-serif; }
+.error { color: #a12622; }
+footer { display: flex; gap: 8px; }
+footer input { flex: 1; min-width: 0; padding: 10px 14px; border: 1px solid #9db1bb; border-radius: 6px; font: inherit; }
